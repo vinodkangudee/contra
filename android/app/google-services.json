@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "1082174102724",
+    "project_id": "contra-b1a51",
+    "storage_bucket": "contra-b1a51.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1082174102724:android:de86e879bf465fb35efd91",
+        "android_client_info": {
+          "package_name": "com.example.contra_todo"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "1082174102724-0qfvdlf6v1v86l7tqmoe15rm14js43jg.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.contra_todo",
+            "certificate_hash": "cf622af2a3226f223e8ca22cc95040ec8d66a42a"
+          }
+        },
+        {
+          "client_id": "1082174102724-s1fjk19e328332umeuipk1c9ta22cqp2.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBsRkAeXQFh5lEVV9I-GnLsrEzQPs_IPhw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "1082174102724-s1fjk19e328332umeuipk1c9ta22cqp2.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
